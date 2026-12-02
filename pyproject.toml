@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cutcheck"
-version = "0.1.0"
-description = "Pre-publish video QC, safe-zone verification, anti-repetition guardrails, and evidence-grounded fact/claim verification for Claude Code."
+version = "0.1.1"
+description = "Free local video metadata, loudness, loop similarity, platform safe-zone, and creator tracking tools for Claude Code."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []

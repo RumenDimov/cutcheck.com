@@ -1,14 +1,15 @@
 {
   "name": "cutcheck-marketplace",
+  "description": "Free local video quality-control and workflow tools for independent creators.",
   "owner": {
-    "name": "CutCheck"
+    "name": "Rumen Dimov"
   },
   "plugins": [
     {
       "name": "cutcheck",
       "source": "./",
-      "description": "Local video metadata, loudness, safe-zone and tracker tools.",
-      "version": "0.1.0"
+      "description": "Free local video checks for metadata, loudness, loops, platform safe zones, and creator workflow.",
+      "version": "0.1.1"
     }
   ]
 }

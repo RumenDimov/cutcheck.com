@@ -1,11 +1,15 @@
 {
   "name": "cutcheck",
-  "version": "0.1.0",
-  "description": "Local video metadata, loudness, safe-zone and tracker tools.",
+  "displayName": "CutCheck Core",
+  "version": "0.1.1",
+  "description": "Free local video-checking tools for Claude Code: inspect metadata, loudness, loop similarity, platform safe zones, and a creator tracker before publishing.",
   "author": {
-    "name": "CutCheck"
+    "name": "Rumen Dimov"
   },
   "license": "MIT",
+  "homepage": "https://rumendimov.github.io/cutcheck-pro-site/",
+  "repository": "https://github.com/RumenDimov/cutcheck.com",
+  "icon": "branding/cutcheck-icon.png",
   "keywords": [
     "video-qc",
     "youtube",
