@@ -4,7 +4,14 @@ Free local tools for video metadata, loudness, loop similarity, platform safe zo
 
 ## Install
 
-Add this folder as a local plugin marketplace, then install `cutcheck`. Run `/cutcheck:doctor` to inspect FFmpeg/FFprobe availability. Python 3.10+ and FFmpeg are required; OCR extras are optional (`pip install -e ".[ocr]"`).
+In Claude Code, add the public marketplace and install the plugin:
+
+```text
+/plugin marketplace add RumenDimov/cutcheck.com
+/plugin install cutcheck@cutcheck-marketplace
+```
+
+Run `/cutcheck:doctor` to inspect FFmpeg/FFprobe availability. Python 3.10+ and FFmpeg are required. OCR is optional; to install it, clone the repo and install its extra with `pip install -e ".[ocr]"` from the clone.
 
 The plugin uses Python locally and has no hosted service or API credential requirement. Optional Ollama support is not required for Core.
 

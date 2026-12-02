@@ -1,1 +1,0 @@
-CutCheck Core is distributed under the MIT License. See LICENSE-MIT.txt.

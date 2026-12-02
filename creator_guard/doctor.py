@@ -74,6 +74,7 @@ def format_doctor(report: dict[str, Any]) -> str:
     lines = [
         f"CutCheck Doctor (tier: {report['tier']}, Python {report['python']})",
         f"Core ready (FFmpeg/FFprobe): {'YES' if report['core_ready'] else 'NO'}",
+        "Tier is determined by installed CutCheck code; optional Python packages do not unlock Pro.",
         "",
         "Binaries:",
     ]

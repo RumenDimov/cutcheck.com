@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "creator-guard": {
+    "cutcheck": {
       "command": "python",
       "args": [
         "-I",

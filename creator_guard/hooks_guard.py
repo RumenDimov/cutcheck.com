@@ -1,11 +1,11 @@
-"""Claude Code PreToolUse safety hook: blocks unguarded live upload commands unless --dry-run or QC verified."""
+"""Claude Code PreToolUse hook for common publish.py live-upload invocations."""
 from __future__ import annotations
 
 import json
 import re
 import sys
 
-RISKY_UPLOAD = re.compile(r"\b(publish\.py|ig_insights\.py\s+publish)\b")
+RISKY_UPLOAD = re.compile(r"\bpublish\.py\b", re.I)
 LIVE_FLAG = re.compile(r"(--upload|--apply)\b")
 
 
@@ -14,8 +14,8 @@ def evaluate_command(command: str) -> tuple[bool, str | None]:
     if RISKY_UPLOAD.search(command) and LIVE_FLAG.search(command):
         return (
             False,
-            "CutCheck safety hook: live upload flag (--upload/--apply) detected. "
-            "Run dry-run + /cutcheck:qc + /cutcheck:fact-check first, and let the user confirm live publishing.",
+            "CutCheck blocked a publish.py command with a live flag (--upload/--apply). "
+            "Review the command and run it manually only when you intend to publish.",
         )
     return True, None
 
