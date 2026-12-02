@@ -1,0 +1,22 @@
+{
+  "project": "my-channel",
+  "episodes_dir": "episodes",
+  "output_dir": "output",
+  "evidence_register": "evidence-register.md",
+  "claims_register": "claims.json",
+  "tracker_dir": "Tracker",
+  "qc": {
+    "frame1_hook": true,
+    "loop": false,
+    "bans": [
+      "platform watermark",
+      "another creator's handle"
+    ],
+    "words": [
+      "yourbrand"
+    ],
+    "lufs_target": -14.0,
+    "lufs_tolerance": 1.0,
+    "true_peak_max": -1.5
+  }
+}

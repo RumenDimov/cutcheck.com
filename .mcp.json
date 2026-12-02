@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "creator-guard": {
+      "command": "python",
+      "args": [
+        "-I",
+        "${CLAUDE_PLUGIN_ROOT}/bin/mcp_server.py"
+      ]
+    }
+  }
+}

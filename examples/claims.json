@@ -1,0 +1,11 @@
+[
+  {
+    "id": "C001",
+    "pieces": ["VID-001"],
+    "claim": "Participants estimated 7 attempts; the average was 2.",
+    "source": "Author & Writer (2024), Journal of Examples 12(3) 40-52",
+    "url": "https://example.org/study",
+    "checked": "2026-11-24",
+    "confidence": "high"
+  }
+]

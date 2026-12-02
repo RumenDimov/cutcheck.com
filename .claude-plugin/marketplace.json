@@ -1,0 +1,14 @@
+{
+  "name": "cutcheck-marketplace",
+  "owner": {
+    "name": "CutCheck"
+  },
+  "plugins": [
+    {
+      "name": "cutcheck",
+      "source": "./",
+      "description": "Local video metadata, loudness, safe-zone and tracker tools.",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version": "0.1.0",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "lufs_tolerance": 1.0
+  },
+  "audio": {
+    "music_under_voice_db": [16, 25],
+    "fade_ms_at_cuts": [20, 60],
+    "duck_attack_ms": 80,
+    "duck_release_ms": 400
+  },
+  "type": {
+    "min_font_px_1080": 56,
+    "max_hook_words": 8
+  },
+  "qc_rules": [
+    { "id": "loudness", "severity": "fail", "desc": "Integrated LUFS within target tolerance and true peak below ceiling." },
+    { "id": "safe_zone", "severity": "review", "desc": "Overlay text stays clear of platform UI safe zones." },
+    { "id": "text_overflow", "severity": "fail", "desc": "No overlay text clipped by frame edges." },
+    { "id": "frame1_hook", "severity": "fail", "desc": "Frame 1 (0.0s) displays complete hook text when required by project config." },
+    { "id": "loop_ssim", "severity": "review", "desc": "First vs last frame SSIM >= 0.80 when looping is enabled." },
+    { "id": "banned_elements", "severity": "fail", "desc": "No project-banned visual elements appear in sampled frames." }
+  ]
+}

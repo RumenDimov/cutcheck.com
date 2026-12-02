@@ -1,0 +1,16 @@
+{
+  "id": "tiktok",
+  "version": "0.1.0",
+  "formats": {
+    "short_voiced": { "duration_s": [15, 60], "aspect": "9:16", "res": [1080, 1920], "fps": 30 },
+    "short_silent": { "duration_s": [7, 25], "aspect": "9:16", "res": [1080, 1920], "fps": 30, "loop_to_first_frame": true }
+  },
+  "safe_zone_px": {
+    "top": 130,
+    "bottom": 480,
+    "left": 60,
+    "right": 160,
+    "verify": true,
+    "note": "Conservative 1080x1920 estimate: top bar, bottom caption/buttons, right action rail."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "instagram",
+  "version": "0.1.0",
+  "formats": {
+    "reel_voiced": { "duration_s": [15, 90], "aspect": "9:16", "res": [1080, 1920], "fps": 30 },
+    "reel_silent": { "duration_s": [7, 25], "aspect": "9:16", "res": [1080, 1920], "fps": 30, "loop_to_first_frame": true }
+  },
+  "safe_zone_px": {
+    "top": 250,
+    "bottom": 560,
+    "left": 60,
+    "right": 140,
+    "verify": true,
+    "note": "Conservative 1080x1920 estimate for Reels caption/button overlays."
+  }
+}

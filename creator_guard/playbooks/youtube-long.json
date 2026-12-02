@@ -1,0 +1,19 @@
+{
+  "id": "youtube-long",
+  "version": "0.1.0",
+  "formats": {
+    "long_form": { "duration_s": [120, 3600], "aspect": "16:9", "res": [1920, 1080], "fps": 30 }
+  },
+  "safe_zone_px": {
+    "top": 40,
+    "bottom": 120,
+    "left": 40,
+    "right": 40,
+    "verify": true,
+    "note": "16:9 margins keeping text clear of player scrubber and bottom-right duration badge on thumbnails."
+  },
+  "thumbnail": {
+    "bottom_right_badge_box_1280x720": [998, 562, 282, 158],
+    "max_luma_spread": 40
+  }
+}
