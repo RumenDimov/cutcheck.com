@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">CutCheck mark</title>
+  <desc id="desc">A check mark framed by open crop corners.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="31" fill="#13243A"/>
+  <g fill="none" stroke="#39D6B5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 49V32a4 4 0 0 1 4-4h17M98 49V32a4 4 0 0 0-4-4H77M30 77v17a4 4 0 0 0 4 4h17M98 77v17a4 4 0 0 1-4 4H77"/>
+  </g>
+  <path d="m42 63 15 15 31-34" fill="none" stroke="#F6FBFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="101" cy="27" r="6" fill="#F4BC5C"/>
+</svg>

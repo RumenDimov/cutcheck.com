@@ -1,3 +1,5 @@
+![CutCheck logo](branding/cutcheck-logo.svg)
+
 # CutCheck Core — Claude Code Plugin
 
 Free local tools for video metadata, loudness, loop similarity, platform safe zones, and a simple content tracker.
